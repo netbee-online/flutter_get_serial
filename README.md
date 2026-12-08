@@ -1,3 +1,5 @@
+[فارسی](./README-fa.md) | [English](./README.md)
+
 # flutter_get_serial
 
 ```
